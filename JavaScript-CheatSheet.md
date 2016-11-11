@@ -11,7 +11,7 @@ R2: https://github.com/adam-p/markdown-here/wiki/Tips-and-Tricks#inlinehtml
 * Block
 
 		```javascript
-		code
+		YOUR-CODE
 		```
 
 * Inline
@@ -45,145 +45,147 @@ Happy <span class="hi">Birthday</span> my friend!
 ![here should be an image][img01]
 
 [img01]: https://github.com/dybe-hs2016/soundtracker-mobile/wiki/_images/_sample-image.png "Image Title Text"
-# Basics Principles
-* Structure:  
-	A.B();
-* Get in the habit of typing exactly as much as you need to, and no more!
 
+# Basics Principles
+ * Structure:  
+	A.B();
+ * Get in the habit of typing exactly as much as you need to, and no more!
 
 ## Syntax
-* The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
+ * The computer doesn't worry about extra spaces between words or brackets. It just cares about the order of where things are placed and that you have used the right characters (){}[]"";
 
 ## Semantics
-* Nouns -> Things -> Data (Numbers, Strings, Variables)
-* Verbs -> Actions -> Functions
-* Objects combine Data and Functions
+ * Nouns -> Things -> Data (Numbers, Strings, Variables)
+ * Verbs -> Actions -> Functions
+ * Objects combine Data and Functions
 
 ## Data Types
 
 * Primitive Data Types
-	* String
-		* ```"foo bar"```
-	* Number
-		* ``` 42, 6, 7 ```
-	* Boolean
-		* ``` true, false, 5 > 4 ```
-	* ---Undefined---
-	* ---Null---
+ * String
+  * ``` "foo bar" ```
+ * Number
+  * ``` 42, 6, 7 ```
+ * Boolean
+  * ``` true, false, 5 > 4 ```
+ * ---Undefined---
+ * ---Null---
 
 * Non-Primitive Data Types
-	* Array
-	* Object
-	* ---RegExp---
+ * Array
+ * Object
+ * ---RegExp---
 
 ## Operators
-* Arithmetic Operators
-* Comparison Operators
-	* Any time comparisons are made, a Boolean value is returned.
-* Boolean (Logical) Operators
+ * Arithmetic Operators
+ * Comparison Operators
+  * Any time comparisons are made, a Boolean value is returned.
+ * Boolean (Logical) Operators
 
 ## Functions
 
 ## Conditions
-* if-else-elseif
-* Switch
+ * if-else-elseif
+ * Switch
 
 ## Nested Condition
 	```javascript
-	if(x) {
-		if(x.y) {
-			code;
-		}
+		if(x) {
+			if(x.y) {
+				code;
+			}
+			else {
+				code;
+			}
 		else {
 			code;
 		}
-	else {
-		code;
-	}
-	}
+		};
 	 ```
 * FizzBuzz: We want to count from 1 to 20. But if the number is divisible by 3, we're going to print "Fizz". And if the number is divisible by 5 we're going to print "Buzz".
 
 	```java script
 		<!-- for loop to count from 1 to 20 -->
 		for (var i = 1; i <= 20; i++) {
-			
+
 			<!-- firs condition to sort out intersecting set of all numbers devisible by 3 or 5 -->
-		    if (i%3 === 0 || i%5 === 0) {
-		    	
-		    	<!-- second (nested) condition to print FizzBuzz -->
-		        if (i%3 === 0 && i%5 === 0) {
-		            console.log("FizzBuzz");
-		        <!-- print Buzz -->
-		        }
-		        else if (i%5 === 0) {
-		            console.log("Buzz");
-		        }
+			if (i%3 === 0 || i%5 === 0) {
 
-		        <!-- for the rest of the intersecting set -->
-		        else {
-		        console.log("Fizz");
-		        }
-		    }
+				<!-- second (nested) condition to print FizzBuzz -->
+				if (i%3 === 0 && i%5 === 0) {
+				    console.log("FizzBuzz");
+				<!-- print Buzz -->
+				}
+				else if (i%5 === 0) {
+				    console.log("Buzz");
+				}
 
-		    <!-- print the nuber if its not devisable by 3 or 5 -->
-		    else {
-		    console.log(i);
-		    }
+				<!-- for the rest of the intersecting set -->
+				else {
+				console.log("Fizz");
+				}
+			}
+
+			<!-- print the nuber if its not devisable by 3 or 5 -->
+			else {
+				console.log(i);
+			}
 		};
 	```
 
 ## Loops
-* for
-* while
-* do/wile
+ * for
+ * while
+ * do/wile
 
 # Objects
 
-<!-- after here is content, that belongs into the list above! -->
+ <!-- after this point is content, that belongs into the list above! -->
 
-* Numbers
-	* all numbers [42 ; 3.14159265359]
-	* you can do math with numbers : + - * / () % 
+ * Numbers
+  * all numbers [42 ; 3.14159265359]
+  * you can do math with numbers : + - * / () % 
 
-* Strings
-	* sequences of characters, spaces and numbers surrounded by " "
-	* useful as labels, names, and content for your programs
-* Substrings
-	* Part of a String. eg: firs 50 characters of a message.
-	* "string".substring(x, y); WHERE x = fist character index; y = last character index (starting index at 0).
+ * Strings
+  * sequences of characters, spaces and numbers surrounded by " "
+  * useful as labels, names, and content for your programs
+ * Substrings
+  * Part of a String. eg: firs 50 characters of a message.
+  * "string".substring(x, y); WHERE x = fist character index; y = last character index (starting index at 0).
 
-* Booleans
-	* booleans can be either 'true' or 'false'
-	* compare numbers : < / > /  ==== / !== / <= / >=
-	* == vs ===
-		* a = "red" / b = a / c = "red"
-		* == do 2 Objects have the same content?
-		* === are 2 Objects the same?
-		* b == c : t / b === c : t
-		* c == a : t / c === a : f
+ * Booleans
+  * booleans can be either 'true' or 'false'
+  * compare numbers : < / > /  ==== / !== / <= / >=
+  * == vs ===
+   * a = "red" / b = a / c = "red"
+   * == do 2 Objects have the same content?
+   * === are 2 Objects the same?
+   * b == c : t / b === c : t
+   * c == a : t / c === a : f
 
-* Comparison
-	* console.log("Goody Donaldson".length  > 8); -> 'true'
-	* console.log(8*2  === 16); -> 'true'
+ * Comparison
+  * ``` console.log("Goody Donaldson".length  > 8); ``` -> 'true'
+  * ``` console.log(8*2  === 16); ``` -> 'true'
 
-* Variables
-	* Store values
-	* Case sensitive name
-	* Call by typing the variables Name
-	* Overrite with new value of itsselfe varName = varName*x	
-	* var varName = data;
-		* sugar: varName = data;
-	* data = 32 -> data type is a Number
-	* data = "string/32" -> data type is String
-	* data = true -> data type is Booleans
-* Scope
-	* The scope of a variable can either be global or local
-	* Global Variables are definde outside of a function and thus accessible anywhere
-	* Local Variables are defined inside a function and thus accessible just inside the corresponding function
-	* The keyword var declares the scope of a variable, depending on whether the variable is defined inside or outside of a function
-	* A variable definded without the keyword var is a global variable???
-	* 	//this has global scope
+ * Variables
+  * Store values
+  * Case sensitive name
+  * Call by typing the variables Name
+  * Overrite with new value of itsselfe varName = varName*x	
+ * var varName = data;
+ * sugar: varName = data;
+ * data = 32 -> data type is a Number
+ * data = "string/32" -> data type is String
+ * data = true -> data type is Booleans
+ * Scope
+  * The scope of a variable can either be global or local
+  * Global Variables are definde outside of a function and thus accessible anywhere
+  * Local Variables are defined inside a function and thus accessible just inside the corresponding function
+  * The keyword var declares the scope of a variable, depending on whether the variable is defined inside or outside of a function
+  * A variable definded without the keyword var is a global variable???
+
+  	```javascript
+		//this has global scope
 		var my_number = 7;
 
 		var timesTwo = function(number) {
@@ -197,14 +199,19 @@ Happy <span class="hi">Birthday</span> my friend!
 
 		console.log("Outside the function my_number is: ")
 		console.log(my_number); // 7
-* if - else
-	```javascript
-	if (condition) {
-		answer;
-	} else {
-	 	answer when if returns false;
-	}	
 	```
+
+
+ * if - else
+	 ```javascript
+		 if (condition) {
+			answer;
+		 } else {
+		 	answer when if returns false;
+		 }
+	 ```
+
+<!-- CLEANED UP UP TO THIS POINT -->
 
 		// will return 'true' or 'false'  
 	*	if (prompt("multiply seven by nine") === "42")  
